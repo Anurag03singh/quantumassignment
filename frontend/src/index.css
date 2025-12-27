@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Primary Colors */
+  --primary-cyan: #00CED1;
+  --primary-cyan-dark: #008B8B;
+  --primary-cyan-hover: #00B8BB;
+  
+  /* Card & Background Colors */
+  --card-navy: #2B3E50;
+  --card-navy-dark: #1E2A38;
+  
+  /* Input Colors */
+  --input-bg: #E8E8E8;
+  --input-bg-focus: #F5F5F5;
+  --input-text: #333;
+  --input-placeholder: #999;
+  
+  /* Status Colors */
+  --status-active: #28a745;
+  --status-suspended: #dc3545;
+  --status-inactive: #ff9800;
+  
+  /* Action Colors */
+  --action-edit: #4A90E2;
+  --action-delete: #E74C3C;
+  
+  /* Neutral Colors */
+  --gray-100: #f8f9fa;
+  --gray-200: #e0e0e0;
+  --gray-300: #BDC3C7;
+  --gray-400: #999;
+  --gray-500: #666;
+  --gray-600: #333;
+  
+  /* White & Black */
+  --white: #ffffff;
+  --black: #000000;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.3);
+  --shadow-cyan: 0 6px 20px rgba(0, 206, 209, 0.4);
+  
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-circle: 50%;
+  
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 24px;
+  
+  /* Typography */
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+}
+
+html, body {
+  height: 100%;
+}
+
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(180deg, var(--primary-cyan) 0%, var(--primary-cyan-dark) 100%);
+  min-height: 100vh;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
